@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#318CE7">
+  <title>Get Your Bit Together</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Londrina+Solid:wght@400;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Hand-drawn doodles in the background -->
+  <svg id="doodles" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <!-- star, top left -->
+    <path d="M140 92 l14 34 36 3 -28 22 9 35 -31 -20 -31 19 10 -34 -27 -24 37 -2 z"/>
+    <!-- squiggle, top -->
+    <path d="M520 70 c20 -25 40 25 60 0 s40 25 60 0 s40 25 60 0 s40 25 60 0"/>
+    <!-- spiral, right -->
+    <path d="M1440 210 c0 -14 22 -14 22 2 c0 24 -38 26 -40 -2 c-2 -36 54 -38 58 2 c4 46 -70 50 -74 0"/>
+    <!-- arrow, left middle -->
+    <path d="M70 520 c60 -40 120 -30 170 10 M215 500 l26 32 -38 6"/>
+    <!-- lightbulb, bottom right -->
+    <path d="M1380 700 c-40 0 -60 -30 -60 -58 c0 -40 30 -64 60 -64 s60 24 60 64 c0 28 -20 58 -60 58 z M1362 714 h36 M1366 730 h28 M1380 606 v30 M1366 626 h28"/>
+    <!-- exclamation scribble, bottom left -->
+    <path d="M300 760 l8 -80 M306 800 l1 4"/>
+    <!-- little stars -->
+    <path d="M1230 90 v24 M1218 102 h24"/>
+    <path d="M820 820 v20 M810 830 h20"/>
+    <path d="M1520 470 v22 M1509 481 h22"/>
+    <!-- loop line, bottom -->
+    <path d="M620 860 c40 -40 80 40 120 0 c20 -20 -20 -40 -30 -10 c-10 30 60 40 90 10 c30 -30 70 20 110 -10"/>
+    <!-- speech bubble, top right -->
+    <path d="M1080 150 c0 -40 120 -40 120 0 c0 34 -70 40 -96 30 l-26 18 6 -26 c-4 -6 -4 -14 -4 -22 z"/>
+    <!-- underline swoosh, left -->
+    <path d="M90 330 c80 18 160 14 230 -10"/>
+  </svg>
+
+  <div id="app"></div>
+
+  <!-- Firebase (compat build: works with plain script tags) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
